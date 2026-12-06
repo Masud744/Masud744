@@ -220,7 +220,7 @@
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Masud744&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Masud744&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
 <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Masud744&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50&utcOffset=6">
-<img height="169em" src="https://streak-stats.demolab.com/?user=masud744&background=0D1117&border=1565C0&stroke=1565C0&ring=4CAF50&fire=2196F3&currStreakNum=E3F2FD&sideNums=E3F2FD&currStreakLabel=90CAF9&sideLabels=90CAF9&dates=A5D6A7" alt="Masud's Streak Stats" />
+<img height="169em" src="https://streak-stats.demolab.com/?user=Masud744&background=0D1117&border=1565C0&stroke=1565C0&ring=4CAF50&fire=2196F3&currStreakNum=E3F2FD&sideNums=E3F2FD&currStreakLabel=90CAF9&sideLabels=90CAF9&dates=A5D6A7" alt="Masud's Streak Stats" />
 
 </div>
 
